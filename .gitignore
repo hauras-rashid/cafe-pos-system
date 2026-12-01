@@ -1,0 +1,19 @@
+# Build
+target/
+out/
+*.class
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+bin/
+
+# Lokale Konfiguration
+.env
+
+# OS
+.DS_Store

@@ -1,0 +1,18 @@
+services:
+  db:
+    image: docker.io/library/mariadb:11.4
+    environment:
+      MARIADB_DATABASE: cafe_pos_db
+      MARIADB_USER: cafe
+      TZ: Europe/Berlin
+      MARIADB_PASSWORD: cafe
+      MARIADB_ROOT_PASSWORD: root
+    ports:
+      - "127.0.0.1:3307:3306"
+    volumes:
+      - ./db/schema.sql:/docker-entrypoint-initdb.d/01-schema.sql:ro
+      - ./db/testdaten.sql:/docker-entrypoint-initdb.d/02-testdaten.sql:ro
+      - cafe-db-daten:/var/lib/mysql
+
+volumes:
+  cafe-db-daten:

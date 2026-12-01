@@ -1,0 +1,227 @@
+/* Dunkles Design mit Weinrot für die vorläufige Kassen-Oberfläche */
+
+.root {
+    -hintergrund: #0f0c0d;
+    -flaeche: #181314;
+    -kachel: #1f1819;
+    -rand: #33262a;
+    -text: #f1e7e9;
+    -leise: #9c8a8f;
+    -weinrot: #8b1e3f;
+    -weinrot-hell: #a8294f;
+    -weinrot-dunkel: #5e142b;
+
+    -fx-background-color: -hintergrund;
+    -fx-font-family: "Inter", "Noto Sans", "DejaVu Sans", sans-serif;
+    -fx-font-size: 14px;
+}
+
+.label {
+    -fx-text-fill: -text;
+}
+
+.leise {
+    -fx-text-fill: -leise;
+}
+
+/* Kopfzeile */
+.kopf {
+    -fx-padding: 18 24 18 24;
+    -fx-background-color: -flaeche;
+    -fx-border-color: transparent transparent -weinrot transparent;
+    -fx-border-width: 0 0 2 0;
+}
+
+.titel {
+    -fx-font-size: 22px;
+    -fx-font-weight: bold;
+    -fx-text-fill: -text;
+}
+
+.ueberschrift {
+    -fx-font-size: 18px;
+    -fx-font-weight: bold;
+}
+
+/* Kategorien */
+.kategorie {
+    -fx-background-color: transparent;
+    -fx-text-fill: -leise;
+    -fx-border-color: -rand;
+    -fx-border-radius: 18;
+    -fx-background-radius: 18;
+    -fx-padding: 7 16 7 16;
+    -fx-cursor: hand;
+}
+
+.kategorie:hover {
+    -fx-text-fill: -text;
+    -fx-border-color: -weinrot;
+}
+
+.kategorie.aktiv {
+    -fx-background-color: -weinrot;
+    -fx-border-color: -weinrot;
+    -fx-text-fill: white;
+}
+
+/* Produktkacheln */
+.kachel {
+    -fx-background-color: -kachel;
+    -fx-border-color: -rand;
+    -fx-border-radius: 10;
+    -fx-background-radius: 10;
+    -fx-padding: 14;
+    -fx-alignment: top-left;
+    -fx-content-display: graphic-only;
+    -fx-cursor: hand;
+}
+
+.kachel:hover {
+    -fx-border-color: -weinrot;
+    -fx-background-color: #261b1e;
+}
+
+.kachel:pressed {
+    -fx-background-color: -weinrot-dunkel;
+}
+
+.kachel-name {
+    -fx-font-size: 15px;
+    -fx-font-weight: bold;
+}
+
+.kachel-preis {
+    -fx-font-size: 17px;
+    -fx-text-fill: #e58aa4;
+    -fx-font-weight: bold;
+}
+
+.kachel-info {
+    -fx-font-size: 12px;
+    -fx-text-fill: -leise;
+}
+
+/* Bon */
+.bon {
+    -fx-background-color: -flaeche;
+    -fx-border-color: transparent transparent transparent -rand;
+    -fx-border-width: 0 0 0 1;
+    -fx-padding: 20;
+}
+
+.zeile {
+    -fx-background-color: -kachel;
+    -fx-background-radius: 8;
+    -fx-padding: 10 12 10 12;
+}
+
+.zeile-name {
+    -fx-font-weight: bold;
+}
+
+.menge {
+    -fx-background-color: transparent;
+    -fx-border-color: -rand;
+    -fx-border-radius: 6;
+    -fx-background-radius: 6;
+    -fx-text-fill: -text;
+    -fx-min-width: 30;
+    -fx-min-height: 30;
+    -fx-padding: 0;
+    -fx-cursor: hand;
+}
+
+.menge:hover {
+    -fx-border-color: -weinrot;
+    -fx-background-color: -weinrot-dunkel;
+}
+
+.anzahl {
+    -fx-min-width: 22;
+    -fx-alignment: center;
+    -fx-font-weight: bold;
+}
+
+.betrag {
+    -fx-font-weight: bold;
+}
+
+.summenzeile {
+    -fx-border-color: -rand transparent transparent transparent;
+    -fx-border-width: 1 0 0 0;
+    -fx-padding: 14 0 0 0;
+}
+
+.summe {
+    -fx-font-size: 26px;
+    -fx-font-weight: bold;
+}
+
+/* Knöpfe unten */
+.haupt {
+    -fx-background-color: -weinrot;
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+    -fx-font-size: 15px;
+    -fx-background-radius: 8;
+    -fx-padding: 12 18 12 18;
+    -fx-cursor: hand;
+}
+
+.haupt:hover {
+    -fx-background-color: -weinrot-hell;
+}
+
+.haupt:pressed {
+    -fx-background-color: -weinrot-dunkel;
+}
+
+.neben {
+    -fx-background-color: transparent;
+    -fx-text-fill: -leise;
+    -fx-border-color: -rand;
+    -fx-border-radius: 8;
+    -fx-background-radius: 8;
+    -fx-padding: 12 16 12 16;
+    -fx-cursor: hand;
+}
+
+.neben:hover {
+    -fx-text-fill: -text;
+    -fx-border-color: -weinrot;
+}
+
+.fehler {
+    -fx-text-fill: #f0a3b5;
+    -fx-background-color: #2a1318;
+    -fx-background-radius: 8;
+    -fx-padding: 16;
+}
+
+/* Rollbereiche ohne hellen Rahmen */
+.scroll-pane {
+    -fx-background-color: transparent;
+    -fx-padding: 0;
+}
+
+.scroll-pane > .viewport {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar {
+    -fx-background-color: transparent;
+}
+
+.scroll-bar .thumb {
+    -fx-background-color: -rand;
+    -fx-background-radius: 4;
+}
+
+.scroll-bar .increment-button,
+.scroll-bar .decrement-button,
+.scroll-bar .increment-arrow,
+.scroll-bar .decrement-arrow {
+    -fx-padding: 0;
+    -fx-shape: "";
+}
